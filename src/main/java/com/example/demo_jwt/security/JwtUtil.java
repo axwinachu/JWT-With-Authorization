@@ -28,7 +28,7 @@ public class JwtUtil {
     public String extractEmail(String token){
        return  Jwts.parserBuilder()
                 .setSigningKey(SECRETKEY)
-                .build()//
+                .build()
                 .parseClaimsJws(token)
                 .getBody()
                 .getSubject();
